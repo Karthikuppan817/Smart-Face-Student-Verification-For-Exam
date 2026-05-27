@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  color: #111;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #0B3D2E;
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 26px;
+  font-weight: 700;
+  color: #F4D03F !important;
+}
+
+.nav-link {
+  color: #ffffff !important;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #F4D03F !important;
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(11,61,46,0.9), rgba(11,61,46,0.9)),
+    url("../images/hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 52px;
+  font-weight: 700;
+}
+
+.hero h3 {
+  color: #F4D03F;
+  margin: 15px 0;
+}
+
+.hero p {
+  color: #eaeaea;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.btn-main {
+  display: inline-block;
+  margin-top: 25px;
+  background: #F4D03F;
+  color: #111;
+  padding: 14px 40px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-main:hover {
+  background: #ffffff;
+  color: #0B3D2E;
+}
+
+/* ===== ABOUT ===== */
+.about {
+  padding: 80px 0;
+}
+
+.about h2 {
+  color: #0B3D2E;
+  font-weight: 700;
+}
+
+.about p {
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+.feature-box {
+  background: #0B3D2E;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.feature-box ul {
+  list-style: none;
+}
+
+.feature-box li {
+  color: #ffffff;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+/* ===== CTA ===== */
+.cta {
+  background: #111111;
+  padding: 70px 0;
+  text-align: center;
+}
+
+.cta h2 {
+  color: #F4D03F;
+  margin-bottom: 20px;
+}
+
+.btn-outline {
+  border: 2px solid #F4D03F;
+  color: #F4D03F;
+  padding: 12px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-outline:hover {
+  background: #F4D03F;
+  color: #111;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #0B3D2E;
+  text-align: center;
+  padding: 15px;
+  color: #F4D03F;
+  font-size: 14px;
+}
